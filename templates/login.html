@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sign in to SmartLearn — your AI-powered learning companion." />
+  <title>Login — SmartLearn</title>
+  <link rel="stylesheet" href="../static/css/style.css" />
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-animated"></div>
+  <div class="particles"></div>
+
+  <!-- Auth Wrapper -->
+  <div class="auth-wrapper">
+    <div class="auth-container">
+
+      <!-- Brand Panel -->
+      <div class="auth-brand">
+        <div class="brand-logo">SL</div>
+        <h2>SmartLearn</h2>
+        <p>Unlock your potential with AI-powered learning. Quizzes, flashcards, and intelligent study paths — all in one place.</p>
+      </div>
+
+      <!-- Form Panel -->
+      <div class="auth-form-panel">
+        <h1>Welcome Back</h1>
+        <p class="subtitle">Sign in to continue your learning journey</p>
+
+        <form id="login-form" autocomplete="off">
+          <!-- Email -->
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <div class="input-wrapper">
+              <span class="input-icon">✉️</span>
+              <input type="email" id="login-email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <!-- Password -->
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <div class="input-wrapper">
+              <span class="input-icon">🔒</span>
+              <input type="password" id="login-password" placeholder="••••••••" required />
+              <button type="button" class="password-toggle">👁️</button>
+            </div>
+          </div>
+
+          <!-- Options -->
+          <div class="form-options">
+            <label><input type="checkbox" id="remember-me" /> Remember me</label>
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="btn btn-primary" id="btn-login">
+            <span class="btn-text">Sign In</span>
+          </button>
+        </form>
+
+        <!-- Divider -->
+        <div class="divider">or continue with</div>
+
+        <!-- Social -->
+        <div class="social-buttons">
+          <button class="btn-social" id="btn-google" onclick="showToast('Google sign-in coming soon!', 'error')">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M21.35 11.1h-9.18v2.73h5.51c-.24 1.27-.98 2.34-2.09 3.06l3.38 2.62c1.97-1.82 3.11-4.5 3.11-7.59 0-.57-.05-1.13-.14-1.68l-.59.86z"/><path fill="currentColor" d="M12.17 22c2.84 0 5.22-.94 6.96-2.56l-3.38-2.62c-.94.63-2.13 1-3.58 1-2.75 0-5.08-1.86-5.91-4.36l-3.5 2.7C4.73 19.72 8.17 22 12.17 22z"/><path fill="currentColor" d="M6.26 13.46A6.17 6.17 0 0 1 5.93 12c0-.51.12-1 .33-1.46l-3.5-2.7A10.02 10.02 0 0 0 2 12c0 1.62.39 3.16 1.08 4.52l3.18-3.06z"/><path fill="currentColor" d="M12.17 5.64c1.55 0 2.94.53 4.04 1.58l3.02-3.02C17.36 2.47 14.98 1.4 12.17 1.4 8.17 1.4 4.73 3.68 2.76 7.24l3.5 2.7c.83-2.5 3.16-4.3 5.91-4.3z"/></svg>
+            Google
+          </button>
+          <button class="btn-social" id="btn-github" onclick="showToast('GitHub sign-in coming soon!', 'error')">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            GitHub
+          </button>
+        </div>
+
+        <!-- Footer -->
+        <div class="auth-footer">
+          Don't have an account? <a href="register.html">Create one</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="../static/js/app.js"></script>
+</body>
+</html>
